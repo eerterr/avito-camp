@@ -1,0 +1,5 @@
+Shared: 19 entries; patterns compiled; all examples matched
+Goods: 7 entries; patterns compiled; all examples matched
+Transport: 8 entries; patterns compiled; all examples matched
+Realty: 10 entries; patterns compiled; all examples matched
+Services: 10 entries; patterns compiled; all examples matched

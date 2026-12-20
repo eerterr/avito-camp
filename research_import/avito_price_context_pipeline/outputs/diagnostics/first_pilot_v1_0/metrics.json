@@ -1,0 +1,119 @@
+{
+  "experiment": {
+    "seed": 42,
+    "train_per_cell": 300,
+    "val_per_cell": 35,
+    "train_dialogues": 2400,
+    "validation_dialogues": 280,
+    "validation_by_vertical_and_target": {
+      "Goods|NONE": 35,
+      "Goods|PRICE": 35,
+      "Realty|NONE": 35,
+      "Realty|PRICE": 35,
+      "Services|NONE": 35,
+      "Services|PRICE": 35,
+      "Transport|NONE": 35,
+      "Transport|PRICE": 35
+    }
+  },
+  "candidate_retrieval": {
+    "positive_dialogues": 140,
+    "retrieved_gold_value": 140,
+    "misses": 0,
+    "recall": 1.0,
+    "miss_examples": []
+  },
+  "rule_baseline": {
+    "n_dialogues": 280,
+    "numeric_or_none_accuracy": 0.7607142857142857,
+    "strict_surface_accuracy": 0.7392857142857143,
+    "positive_exact_value_precision": 0.7786259541984732,
+    "positive_exact_value_recall": 0.7285714285714285,
+    "positive_exact_value_f1": 0.7527675276752768,
+    "candidate_recall_positive": 1.0,
+    "none_precision": 1.0,
+    "none_recall": 0.7928571428571428,
+    "none_f1": 0.8844621513944223,
+    "per_vertical": {
+      "Services": {
+        "n": 70,
+        "numeric_or_none_accuracy": 0.6428571428571429,
+        "gold_positive": 35,
+        "gold_none": 35,
+        "pred_none": 21
+      },
+      "Realty": {
+        "n": 70,
+        "numeric_or_none_accuracy": 0.7285714285714285,
+        "gold_positive": 35,
+        "gold_none": 35,
+        "pred_none": 28
+      },
+      "Goods": {
+        "n": 70,
+        "numeric_or_none_accuracy": 0.8428571428571429,
+        "gold_positive": 35,
+        "gold_none": 35,
+        "pred_none": 31
+      },
+      "Transport": {
+        "n": 70,
+        "numeric_or_none_accuracy": 0.8285714285714286,
+        "gold_positive": 35,
+        "gold_none": 35,
+        "pred_none": 31
+      }
+    }
+  },
+  "catboost_ranker": {
+    "n_dialogues": 280,
+    "numeric_or_none_accuracy": 0.8928571428571429,
+    "strict_surface_accuracy": 0.8571428571428571,
+    "positive_exact_value_precision": 0.9583333333333334,
+    "positive_exact_value_recall": 0.8214285714285714,
+    "positive_exact_value_f1": 0.8846153846153847,
+    "candidate_recall_positive": 1.0,
+    "none_precision": 0.9121621621621622,
+    "none_recall": 0.9642857142857143,
+    "none_f1": 0.9375,
+    "per_vertical": {
+      "Services": {
+        "n": 70,
+        "numeric_or_none_accuracy": 0.7714285714285715,
+        "gold_positive": 35,
+        "gold_none": 35,
+        "pred_none": 42
+      },
+      "Realty": {
+        "n": 70,
+        "numeric_or_none_accuracy": 0.9571428571428572,
+        "gold_positive": 35,
+        "gold_none": 35,
+        "pred_none": 35
+      },
+      "Goods": {
+        "n": 70,
+        "numeric_or_none_accuracy": 0.9857142857142858,
+        "gold_positive": 35,
+        "gold_none": 35,
+        "pred_none": 36
+      },
+      "Transport": {
+        "n": 70,
+        "numeric_or_none_accuracy": 0.8571428571428571,
+        "gold_positive": 35,
+        "gold_none": 35,
+        "pred_none": 35
+      }
+    }
+  },
+  "training_summary": {
+    "n_dialogues": 2400,
+    "n_ranking_rows": 10581,
+    "n_features": 426,
+    "candidate_retrieval_misses": 0,
+    "candidate_retrieval_miss_examples": [],
+    "iterations": 300,
+    "depth": 6
+  }
+}

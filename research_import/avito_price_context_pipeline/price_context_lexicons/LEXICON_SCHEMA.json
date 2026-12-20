@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Context disambiguation lexicon",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "scope",
+    "groups"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "scope": {
+      "type": "string"
+    },
+    "description_ru": {
+      "type": "string"
+    },
+    "title_ru": {
+      "type": "string"
+    },
+    "groups": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "id",
+            "label_ru",
+            "category",
+            "strength",
+            "patterns",
+            "interpretation",
+            "notes"
+          ],
+          "properties": {
+            "id": {
+              "type": "string"
+            },
+            "label_ru": {
+              "type": "string"
+            },
+            "category": {
+              "type": "string"
+            },
+            "strength": {
+              "type": "string"
+            },
+            "patterns": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "interpretation": {
+              "type": "string"
+            },
+            "notes": {
+              "type": "string"
+            },
+            "examples": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

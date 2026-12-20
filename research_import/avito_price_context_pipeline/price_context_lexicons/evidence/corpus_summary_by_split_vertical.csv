@@ -1,0 +1,13 @@
+﻿split,vertical,dialogs,messages,candidate_mentions,exact_target_mentions,target_labels_available
+train,Goods,4974,33828,15080,2192.0,True
+train,Transport,5990,34889,15865,3310.0,True
+train,Realty,4556,27018,11610,1542.0,True
+train,Services,4356,42410,26583,679.0,True
+val,Goods,908,5731,2745,349.0,True
+val,Transport,1433,8739,3521,827.0,True
+val,Realty,687,4179,1767,177.0,True
+val,Services,593,5306,3082,57.0,True
+test,Goods,911,5786,2460,,False
+test,Transport,1298,7615,2993,,False
+test,Realty,580,3363,1394,,False
+test,Services,560,5247,3164,,False
